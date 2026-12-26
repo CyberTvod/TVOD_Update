@@ -4,7 +4,3 @@
 
 - 主程序：手动安装请前往 [TVOD Releases](https://github.com/CyberTvod/TVOD/releases) 下载压缩包
 - 插件：在 TVOD 的「插件与更新」中安装
-
----
-
-This repository hosts the files used by the in-app updater of [TVOD](https://github.com/CyberTvod/TVOD). They are downloaded automatically by TVOD. To install the main program manually, download the archive from [TVOD Releases](https://github.com/CyberTvod/TVOD/releases). Plugins are installed in TVOD under 插件与更新 (Plugins and updates).
